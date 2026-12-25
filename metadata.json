@@ -1,0 +1,8 @@
+{
+  "name": "Lightframe Aluminium",
+  "description": "Strong, stylish, built-to-last aluminium doors, windows, showers, and garage doors in Graniteside, Harare, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
